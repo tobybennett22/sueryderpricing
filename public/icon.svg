@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0F4C5C"/>
+  <path d="M128 156a36 36 0 0 1 36-36h118a36 36 0 0 1 25.5 10.5l96 96a36 36 0 0 1 0 51l-112 112a36 36 0 0 1-51 0l-96-96A36 36 0 0 1 128 268V156Z" fill="#F7F5F0"/>
+  <circle cx="204" cy="196" r="22" fill="#0F4C5C"/>
+  <text x="275" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="112" font-weight="800" fill="#0F4C5C">£</text>
+</svg>

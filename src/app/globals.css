@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #0f4c5c;
+  --brand-primary-dark: #0b3948;
+  --surface-warm: #f7f5f0;
+  --ink-high: #102a43;
+}
+
+html,
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================================
+   Thermal Label Roll & A4 Sheet Print Styles (@media print)
+   ========================================================= */
+@media print {
+  @page {
+    margin: 2mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+
+  .print-stage {
+    display: flex !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+  }
+
+  .print-label-card {
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    border: 1.5pt solid #000000 !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* 50mm x 25mm Standard Thermal Label Roll */
+  body[data-print-size="50x25"] .print-label-card,
+  .print-label-card[data-label-size="50x25"] {
+    width: 50mm !important;
+    min-height: 25mm !important;
+  }
+
+  body[data-print-size="50x25"] .print-header {
+    padding: 1mm 2mm !important;
+    background: #000000 !important;
+    color: #ffffff !important;
+  }
+
+  body[data-print-size="50x25"] .print-header span {
+    font-size: 6pt !important;
+  }
+
+  body[data-print-size="50x25"] .print-body {
+    padding: 1.2mm 2mm !important;
+  }
+
+  body[data-print-size="50x25"] .print-title {
+    font-size: 6.5pt !important;
+    line-height: 1.1 !important;
+  }
+
+  body[data-print-size="50x25"] .print-price {
+    font-size: 13pt !important;
+    color: #000000 !important;
+  }
+
+  body[data-print-size="50x25"] .print-giftaid {
+    font-size: 5.5pt !important;
+    padding: 0.4mm 1mm !important;
+  }
+
+  body[data-print-size="50x25"] .print-barcode-wrap {
+    margin-top: 1mm !important;
+    padding-top: 0.8mm !important;
+  }
+
+  body[data-print-size="50x25"] .print-barcode-wrap svg {
+    max-height: 9mm !important;
+    width: 100% !important;
+  }
+
+  /* 57mm x 32mm Wide Thermal Label Roll */
+  body[data-print-size="57x32"] .print-label-card,
+  .print-label-card[data-label-size="57x32"] {
+    width: 57mm !important;
+    min-height: 32mm !important;
+  }
+
+  body[data-print-size="57x32"] .print-header {
+    padding: 1.2mm 2.2mm !important;
+    background: #000000 !important;
+  }
+
+  body[data-print-size="57x32"] .print-header span {
+    font-size: 6.5pt !important;
+  }
+
+  body[data-print-size="57x32"] .print-body {
+    padding: 1.5mm 2.2mm !important;
+  }
+
+  body[data-print-size="57x32"] .print-title {
+    font-size: 7.5pt !important;
+  }
+
+  body[data-print-size="57x32"] .print-price {
+    font-size: 16pt !important;
+    color: #000000 !important;
+  }
+
+  body[data-print-size="57x32"] .print-barcode-wrap svg {
+    max-height: 12mm !important;
+    width: 100% !important;
+  }
+
+  /* A4 Sheet Option (clean cut-out tag at top-left with crop border) */
+  body[data-print-size="a4"] .print-label-card,
+  .print-label-card[data-label-size="a4"] {
+    width: 85mm !important;
+    margin: 8mm !important;
+    border-style: dashed !important;
+  }
+}

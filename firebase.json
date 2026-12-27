@@ -1,0 +1,31 @@
+{
+  "hosting": {
+    "site": "sue-ryder-pricer-uk",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(self)"
+          }
+        ]
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "run": {
+          "serviceId": "sue-ryder-pricer",
+          "region": "europe-west2"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "TagRight UK — Charity Shop Pricer",
+  "short_name": "TagRight UK",
+  "description": "AI-powered UK charity shop pricing and printable barcode tag generator for Sue Ryder volunteers.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5F0",
+  "theme_color": "#0F4C5C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

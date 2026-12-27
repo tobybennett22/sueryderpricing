@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+firebase-debug.log
+firebase-debug.*.log
+.firebase/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Android build & local SDK paths
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
